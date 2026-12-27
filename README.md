@@ -4,6 +4,8 @@
 
 ## 手机阅读
 
+[打开课程目录](https://073765.github.io/civil-procedure-law/) · [从绪论第一目开讲](https://073765.github.io/civil-procedure-law/#MS00-01) · [直接读诉讼标的](https://073765.github.io/civil-procedure-law/#MS02-02)
+
 [下载单文件离线讲义](https://github.com/073765/civil-procedure-law/raw/refs/heads/main/%E6%B0%91%E4%BA%8B%E8%AF%89%E8%AE%BC%E6%B3%95%E5%AD%A6-%E7%A6%BB%E7%BA%BF%E9%98%85%E8%AF%BB.html)，保存后用支持 JavaScript 的浏览器打开。目录、搜索、字号调整和单节复制均可离线使用。书签保存在当前浏览器中，节末的法源链接需要联网。
 
 直接在仓库试读 [绪论第一目](civil-procedure/sections/MS00-01.txt)、[诉讼标的](civil-procedure/sections/MS02-02.txt) 或 [提琴已被拍走，胜诉后能拿回什么](civil-procedure/sections/MT04.txt)。
